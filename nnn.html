@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard หุ้น E-Commerce</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="p.css">
+</head>
+<body>
+
+    <header>
+        <h1>กระดานแนะนำหุ้น E-Commerce ชั้นนำ</h1>
+        <p>คลิกดูข้อมูลและวิเคราะห์กราฟ TradingView</p>
+    </header>
+
+    <main class="container">
+        <div id="companyGrid"></div>
+    </main>
+
+    <div id="overlay" class="hidden">
+        <div class="modal-content">
+            <span id="btnClose">&times;</span>
+            <div id="modalLogoBox"></div>
+            <h2 id="modalTitle">ชื่อบริษัท</h2>
+            <hr>
+            <p id="modalDesc">รายละเอียด...</p>
+            <a id="btnTradingView" href="#" target="_blank" class="btn-trading">
+                วิเคราะห์กราฟที่ TradingView
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Suppawit Leekulwattana</p>
+    </footer>
+
+    <script src="n.js"></script>
+</body>
+</html>
